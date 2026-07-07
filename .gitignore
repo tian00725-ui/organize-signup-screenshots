@@ -1,0 +1,21 @@
+# Screenshot outputs
+ocr_output.tsv
+报名截图识别明细.csv
+报名截图重复提交.csv
+报名截图去重报告.md
+分类整理清单.csv
+人工覆盖.csv
+
+# Output folders
+无效截图/
+重复截图/
+单个截图/
+
+# macOS
+.DS_Store
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
