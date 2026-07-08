@@ -1,0 +1,4 @@
+interface:
+  display_name: "报名截图整理"
+  short_description: "批量识别、去重并分类报名截图"
+  default_prompt: "Use $organize-signup-screenshots to audit and organize signup screenshots into invalid, duplicate, and single JPG folders."
