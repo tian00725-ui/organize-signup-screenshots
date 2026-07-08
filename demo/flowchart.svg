@@ -1,0 +1,64 @@
+<svg viewBox="0 0 680 460" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>报名截图整理工具：5 步流程图</title>
+  <desc>从一堆杂乱的截图，到三个分类文件夹的完整路径</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <style>
+    .th { font-family: -apple-system, sans-serif; font-size: 14px; font-weight: 500; fill: #2C2C2A; }
+    .ts { font-family: -apple-system, sans-serif; font-size: 12px; fill: #5F5E5A; }
+    .arr { stroke: #5F5E5A; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <text class="th" x="340" y="36" text-anchor="middle">截图整理工具 · 5 步流程</text>
+  <text class="ts" x="340" y="56" text-anchor="middle">杂乱截图 → 智能识别 → 人工复查 → 分类输出</text>
+
+  <rect x="60" y="100" width="160" height="56" rx="8" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+  <text class="th" x="140" y="118" text-anchor="middle">1. 收集截图</text>
+  <text class="ts" x="140" y="138" text-anchor="middle">扔进一个文件夹</text>
+
+  <rect x="260" y="100" width="160" height="56" rx="8" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.5"/>
+  <text class="th" x="340" y="118" text-anchor="middle">2. OCR 扫描</text>
+  <text class="ts" x="340" y="138" text-anchor="middle">macOS 本地识别</text>
+
+  <rect x="460" y="100" width="160" height="56" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+  <text class="th" x="540" y="118" text-anchor="middle">3. 智能匹配</text>
+  <text class="ts" x="540" y="138" text-anchor="middle">文件名 + 图像 + 哈希</text>
+
+  <line class="arr" x1="220" y1="128" x2="258" y2="128" marker-end="url(#arrow)"/>
+  <line class="arr" x1="420" y1="128" x2="458" y2="128" marker-end="url(#arrow)"/>
+
+  <rect x="160" y="220" width="180" height="56" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.5"/>
+  <text class="th" x="250" y="238" text-anchor="middle">4. 人工复查</text>
+  <text class="ts" x="250" y="258" text-anchor="middle">看 标黄/标红 行</text>
+
+  <rect x="380" y="220" width="180" height="56" rx="8" fill="#EAF3DE" stroke="#97C459" stroke-width="0.5"/>
+  <text class="th" x="470" y="238" text-anchor="middle">5. 分类输出</text>
+  <text class="ts" x="470" y="258" text-anchor="middle">三个文件夹 + 三份报告</text>
+
+  <line class="arr" x1="540" y1="156" x2="540" y2="180" marker-end="url(#arrow)"/>
+  <line class="arr" x1="540" y1="180" x2="250" y2="180" marker-end="url(#arrow)"/>
+  <line class="arr" x1="250" y1="180" x2="250" y2="218" marker-end="url(#arrow)"/>
+  <line class="arr" x1="340" y1="248" x2="378" y2="248" marker-end="url(#arrow)"/>
+
+  <rect x="80" y="340" width="120" height="44" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+  <text class="th" x="140" y="362" text-anchor="middle" fill="#A32D2D">无效截图</text>
+
+  <rect x="280" y="340" width="120" height="44" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="1"/>
+  <text class="th" x="340" y="362" text-anchor="middle" fill="#BA7517">重复截图</text>
+
+  <rect x="480" y="340" width="120" height="44" rx="8" fill="#EAF3DE" stroke="#97C459" stroke-width="1"/>
+  <text class="th" x="540" y="362" text-anchor="middle" fill="#3B6D11">单个截图</text>
+
+  <line class="arr" x1="430" y1="276" x2="140" y2="338" marker-end="url(#arrow)"/>
+  <line class="arr" x1="510" y1="276" x2="340" y2="338" marker-end="url(#arrow)"/>
+  <line class="arr" x1="560" y1="276" x2="540" y2="338" marker-end="url(#arrow)"/>
+
+  <text class="ts" x="140" y="406" text-anchor="middle">无法识别姓名</text>
+  <text class="ts" x="340" y="406" text-anchor="middle">同一人多次提交</text>
+  <text class="ts" x="540" y="406" text-anchor="middle">有效且唯一</text>
+</svg>
